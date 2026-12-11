@@ -18,7 +18,7 @@
   "SliceThickness": "2.5",
   "RepetitionTime": 3.50876123046875,
   "EchoTime": 0.095036,
-  "PatientID": "S1",
+  "PatientID": "",
   "PatientSex": "M",
   "PatientAge": "26"
 }
