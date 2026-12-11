@@ -1,0 +1,42 @@
+{
+  "version": "2.0",
+  "dataset_id": "on006945",
+  "source": "openneuro",
+  "source_id": "ds006945",
+  "title": "Dataset: T1-Weighted Structural MRI and fMRI of Participants Viewing Self-Avatar Exoskeleton Walking (11 SWS Cycles)",
+  "authors": {
+    "Shantanu Sarkar": {},
+    "Kevin Nathan": {},
+    "Jose L. Contreras-Vidal": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds006945.v1.2.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.8.0",
+  "recording_modality": [
+    "anat",
+    "eeg",
+    "func"
+  ],
+  "datatypes": [
+    "anat",
+    "eeg",
+    "func"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "UH–Methodist Graduate Fellowship for Translational Research"
+    },
+    {
+      "funder_name": "NSF IUCRC BRAIN Center Award #2137255"
+    }
+  ],
+  "acknowledgements": "We acknowledge the invaluable collaboration and visionary support of the late Prof. Robert Grossman. This research would not have been possible without his contributions."
+}
