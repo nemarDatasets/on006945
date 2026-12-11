@@ -1,42 +1,99 @@
 {
   "version": "2.0",
-  "dataset_id": "on006945",
-  "source": "openneuro",
-  "source_id": "ds006945",
+  "pipeline_stage": "validated",
   "title": "Dataset: T1-Weighted Structural MRI and fMRI of Participants Viewing Self-Avatar Exoskeleton Walking (11 SWS Cycles)",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Shantanu Sarkar": {},
     "Kevin Nathan": {},
     "Jose L. Contreras-Vidal": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds006945.v1.2.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on006945",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on006945",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.8.0",
-  "recording_modality": [
-    "anat",
-    "eeg",
-    "func"
-  ],
-  "datatypes": [
-    "anat",
-    "eeg",
-    "func"
   ],
   "funding_references": [
     {
       "funder_name": "UH–Methodist Graduate Fellowship for Translational Research"
     },
     {
-      "funder_name": "NSF IUCRC BRAIN Center Award #2137255"
+      "funder_name": "NSF",
+      "award_number": "2137255",
+      "award_title": "IUCRC BRAIN Center"
     }
   ],
-  "acknowledgements": "We acknowledge the invaluable collaboration and visionary support of the late Prof. Robert Grossman. This research would not have been possible without his contributions."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "anat",
+    "eeg",
+    "func"
+  ],
+  "resource_type_specific": "Structural MRI Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".bval",
+    ".bvec",
+    ".eeg",
+    ".gz",
+    ".json",
+    ".jsonl",
+    ".mat",
+    ".md",
+    ".mp4",
+    ".nii",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xls",
+    ".yml"
+  ],
+  "description": "This dataset contains multimodal neuroimaging recordings from five healthy adults performing kinesthetic motor imagery while viewing a first-person video of themselves walking in an exoskeleton, compared with a simulated resting baseline. It includes structural T1-weighted MRI, functional MRI and simultaneous MR-compatible EEG, organized according to BIDS. Derivatives include SPM statistical outputs, normalized anatomical scans and diffusion tensor imaging outputs. The MRI sessions followed nine sessions of EEG-controlled exoskeleton walking and standing experiments.",
+  "methods_description": "MRI was acquired on a Philips Ingenia 3.0T scanner, including T1-weighted anatomical scans and fMRI in two runs while participants viewed a 10-minute video containing 11 Stop-Walk-Stop cycles and evoked kinesthetic motor imagery. A separate baseline fMRI scan of about 5 minutes was acquired while participants mentally simulated rest. EEG was recorded with an MR-compatible Brain Products cap (59 scalp channels, 4 EOG channels, 1 ECG channel).",
+  "keywords": [
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "exoskeleton"
+    },
+    {
+      "term": "brain-machine interface"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "walking"
+    }
+  ],
+  "source_hash": "9c438d4b604144a4728b1703e4e6d8be9c4b8f927aa5e832d0537e34b9d6f781"
 }
