@@ -17,12 +17,13 @@
   "EthicsApprovals": [
     "The Institutional Review Board of the University of Houston approved the experimental methods for this study (#12345: Human-Robot Interaction Project)."
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds006945.v1.2.1",
+  "DatasetDOI": "10.82901/nemar.on006945",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds006945.v1.2.1",
       "URL": "https://openneuro.org/datasets/ds006945/versions/1.2.1",
       "Version": "1.2.1"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
