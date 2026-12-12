@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset: T1-Weighted Structural MRI and fMRI of Participants Viewing Self-Avatar Exoskeleton Walking (11 SWS Cycles)",
-  "description": "Multimodal neuroimaging dataset from five healthy adults performing kinesthetic motor imagery while viewing first-person video of themselves walking in an exoskeleton, compared with a simulated resting baseline. It includes structural T1-weighted MRI, functional MRI across two walking runs and a baseline run, and simultaneously recorded EEG, organized in BIDS. Derivatives include SPM statistical outputs and diffusion tensor imaging products.",
-  "methods_description": "MRI was acquired on a Philips Ingenia 3.0T scanner, with T1-weighted anatomical scans and fMRI while participants viewed a 10-minute video containing 11 Stop-Walk-Stop cycles, plus a 5-minute simulated resting baseline. EEG was recorded with an MR-compatible Brain Products cap (59 scalp, 4 EOG and 1 ECG channels). MRI sessions followed nine sessions of EEG-controlled exoskeleton walking and standing.",
+  "description": "This dataset contains multimodal neuroimaging recordings from five healthy adults performing kinesthetic motor imagery while viewing first-person video of themselves walking in an exoskeleton, compared with a simulated resting baseline. It includes structural T1-weighted MRI, functional MRI, and simultaneous MR-compatible EEG, collected after nine sessions of EEG-controlled exoskeleton walking and standing. Derivatives include SPM statistical maps, DTI outputs, and a validation workbook.",
+  "methods_description": "MRI was acquired on a Philips Ingenia 3.0T scanner, with T1-weighted anatomical images and fMRI in two runs while participants viewed a 10-minute video containing 11 Stop-Walk-Stop cycles. A separate baseline fMRI scan of about 5 minutes was recorded during simulated rest. EEG was recorded with an MR-compatible Brain Products cap (59 scalp, 4 EOG, and 1 ECG channels).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -28,14 +28,10 @@
       "term": "brain-machine interface"
     },
     {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "term": "structural MRI"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "walking"
     }
   ],
   "related_identifiers": [
@@ -92,5 +88,5 @@
     ".xls",
     ".yml"
   ],
-  "source_hash": "9c438d4b604144a4728b1703e4e6d8be9c4b8f927aa5e832d0537e34b9d6f781"
+  "source_hash": "0866d7877b6b0469859924c91f9cc20fa99bcfbfc8c0f1945e328e9caa46f234"
 }
